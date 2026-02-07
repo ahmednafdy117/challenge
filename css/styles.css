@@ -1,0 +1,39 @@
+body{
+    background-color: white;
+}
+.background {
+    background-color: azure;
+    width: 90%;
+    height: 500px;
+    display: flex;
+    border-radius: 10px;
+    margin: 100px auto;
+
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.card{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 25;
+    text-align: center;
+
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+    border-color: aqua;
+}
+.card h1{
+    color: rgb(12, 45, 54);
+    font-style: oblique;
+    font-weight: 700;
+}
+.card p{
+    color: rgb(8, 60, 98);
+    font-weight: 300;
+    font-style: inherit;
+
+}
